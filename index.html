@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Аренда инструментов в Мурино — каталог проката</title>
+<meta name="description" content="Инструменты для ремонта, уборки и строительства в Мурино. Сравните тарифы и залоги, рассчитайте стоимость аренды. Неофициальный демонстрационный сайт.">
+<link rel="stylesheet" href="assets/css/site.css"><link rel="stylesheet" href="assets/css/rent.css">
+<script defer src="assets/js/menu.js"></script><script defer src="assets/js/catalog.js"></script>
+</head><body id="top">
+<header class="header"><div class="wrap header__inner">
+<a class="mark" href="#top"><b>///</b> ПРОКАТ <span>МУРИНО</span></a>
+<nav class="nav" id="nav"><a href="#products">Каталог</a><a href="#faq">Условия</a><a href="#contacts">Контакты</a></nav>
+<div class="header__actions"><a class="header__phone" data-phone></a><button type="button" class="burger" data-burger aria-controls="nav" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+<main>
+<section class="intro"><div class="wrap hero__inner">
+<div><small>Пункт проката　 /　 Девяткино</small>
+<h1>Аренда<br>инструментов<br>в Мурино</h1>
+<p>Выберите инструмент и срок. Сразу увидите стоимость аренды и размер залога.</p>
+<a class="btn dark" href="#products">Смотреть каталог <span>↓</span></a><a class="route" data-map>На карте ↗</a></div>
+<img id="drill" alt="Иллюстрация аккумуляторной дрели" width="640" height="500"></div></section>
+<div class="strip"><div class="wrap"><span data-address></span><span data-hours></span><span>Неофициальное демо</span></div></div>
+<section class="wrap section" id="products">
+<div class="heading"><h2>Каталог <sup id="count"></sup></h2><input id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию"></div>
+<div id="filters"></div><div id="list" class="grid grid--3" aria-live="polite"></div>
+<p class="hint">Сведения из <a data-source>прайса на Яндекс Картах ↗</a>. Перед поездкой уточните цену и наличие в пункте проката.</p></section>
+<section class="section section--soft" id="faq"><div class="wrap info"><h2>Условия<br>проката</h2><div>
+<details open><summary>Что взять с собой?</summary><p>Для подписания договора аренды инструмента понадобится паспорт. Размер залога указан в карточке каждой позиции, где он известен.</p></details>
+<details><summary>Как рассчитать стоимость?</summary><p>Откройте расчёт в карточке и укажите срок. Залог показан отдельно. Для моделей с разными тарифами расчёт даёт диапазон цен.</p></details>
+<details><summary>Как проверить наличие?</summary><p>Свяжитесь с пунктом проката перед поездкой. Расчёт на сайте не резервирует оборудование.</p></details>
+</div></div></section>
+<footer id="contacts"><div class="wrap info"><div><small>Контакты пункта проката</small><h2 data-address></h2><p data-hours></p></div><div><a data-phone class="big"></a><br><a class="btn yellow" data-tg>Telegram ↗</a><a class="route" data-map>Яндекс Карты ↗</a></div></div><div class="wrap note">Неофициальный демонстрационный сайт. Цены и условия приведены для ознакомления. Изображение инструмента условное.</div></footer>
+</main>
+<dialog id="calc" aria-labelledby="selected"><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form><small>Аренда</small><h2 id="selected"></h2><p id="note"></p>
+<div id="fields"><label>Срок, суток<input type="number" id="days" min="1" step="1" value="1"></label><label id="week">Из них выходных<input id="weekends" type="number" min="0" value="0"></label></div>
+<output id="sum"></output><p id="deposit"></p><a class="btn dark" data-phone></a><a class="route" data-tg>Telegram ↗</a></dialog>
+</body></html>

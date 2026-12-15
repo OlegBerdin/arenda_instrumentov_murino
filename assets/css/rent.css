@@ -1,0 +1,58 @@
+:root{--ink:#171b1a;--brand:#272d2c;--soft:#efefeb;--line:#d9dbd5;--yellow:#ffcf32;--wrap:1220px;--font:Arial,sans-serif}
+html{scroll-padding-top:80px}
+body{background:#f8f8f5}
+.mark{font:bold 19px Arial;letter-spacing:-.7px;color:inherit;white-space:nowrap}
+.mark b{background:var(--yellow);padding:6px 9px;margin-right:6px;letter-spacing:-1px;font:bold italic 22px Arial}
+.mark span{font-weight:400}
+.intro,.yellow{background:var(--yellow)}
+.intro{overflow:hidden;padding:32px 0}
+.intro .hero__inner{grid-template-columns:1fr 1fr;gap:0}
+#drill{width:100%;height:auto}
+small,.strip,.tag{font:bold 12px Arial;letter-spacing:1.2px;text-transform:uppercase}
+h1,h2,h3{letter-spacing:-.055em;line-height:1.02}
+h1{font-size:clamp(42px,5.75vw,80px);margin:22px 0}
+h2{font-size:clamp(36px,4vw,54px);margin:0}
+.intro p{font-size:18px;max-width:415px;line-height:1.45;margin:0 0 26px}
+.btn,.chip,input,button{border-radius:8px;font:inherit}
+.btn,.chip,button{cursor:pointer;font-weight:600}
+.btn{padding:13px 20px}
+.dark,.strip,footer,.chip[aria-pressed=true]{background:var(--ink);color:white}
+.btn:hover,.chip:hover{background:#404643;color:white}
+.btn span{padding-left:12px}
+.route{margin-left:20px;color:inherit;font-weight:bold}
+.strip .wrap,.heading,.bottom,#filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.strip .wrap{padding-block:20px}
+.strip span:last-child{color:#c3c6c2;font-size:10px}
+.section,footer{padding:60px 0}
+sup{font-size:16px;letter-spacing:0;vertical-align:top}
+input{display:block;width:100%;border:1px solid #c9cac4;background:white;padding:13px;color:var(--ink)}
+#search{max-width:350px}
+#filters{justify-content:flex-start;gap:7px;margin:26px 0}
+.chip{background:transparent;border:1px solid #c9cac4;font-size:14px;padding:10px 15px;border-radius:22px}
+.grid{gap:14px}
+article{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;align-items:flex-start}
+article:hover{border-color:#969995}
+.tag{color:#626757;letter-spacing:1px;font-size:11px}
+.tag:before{content:"";display:inline-block;width:10px;height:10px;background:var(--yellow);margin-right:8px;transform:skew(-20deg)}
+h3{font-size:25px;margin:15px 0 22px;letter-spacing:-.035em;line-height:1.15}
+article p{margin:0 0 14px}
+.bottom{margin-top:auto;width:100%;padding-top:16px;border-top:1px solid var(--line)}
+.bottom button{padding:10px 14px;border:none;font-size:14px}
+.bottom strong{font-size:21px;letter-spacing:-.04em}
+.deposit,.hint,.note{font-size:14px;color:#575c5a;margin:8px 0 0}
+.hint{margin-top:24px}.hint a{text-decoration:underline}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+details{border-bottom:1px solid #c6c8c0;padding:16px 0}
+summary{font-size:20px;cursor:pointer;font-weight:bold}
+footer h2,.big{color:white;font-size:clamp(28px,3vw,42px);font-weight:bold;display:block;margin-top:12px}
+footer .note{color:#b4b6b5;margin-top:45px}
+dialog{max-width:min(470px,94vw);padding:28px;border:none;border-radius:16px;color:inherit}
+dialog::backdrop{background:#141719a8}
+dialog h2{font-size:30px;margin:16px 0}
+.close{float:right;border:none;font-size:24px;padding:0 10px}
+output{display:block;font-size:22px;font-weight:bold;margin:16px 0}
+dialog .btn{font-size:15px}
+[hidden]{display:none!important}
+@media(max-width:860px){.intro .hero__inner{grid-template-columns:1fr}.intro{position:relative}#drill{position:absolute;width:43%;right:-2%;bottom:4%}.intro p{max-width:52%}.strip .wrap{display:grid;font-size:11px}.info{grid-template-columns:1fr}.section,footer{padding:36px 0}}
+@media(max-width:620px){.intro p{max-width:100%;font-size:16px}.intro{padding-bottom:0}#drill{position:static;width:260px;justify-self:center}h1{font-size:clamp(36px,11vw,57px)}.route{margin-left:10px;font-size:14px}.btn{padding:13px 14px;font-size:14px}.chip{padding:8px 11px}dialog{padding:20px}#search{max-width:none}.mark{font-size:17px}.strip .wrap{line-height:1.45}}
+.section.wrap{padding-inline:20px}.bottom button{white-space:nowrap}
